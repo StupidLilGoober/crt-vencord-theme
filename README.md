@@ -19,6 +19,7 @@ You can either download the CSS directly from the `theme/` directory in the
 GitHub repository, or you can copy the link to it found here:
 
 ```
+https://github.com/stupidlilgoober/crt-vencord-theme/raw/main/theme/CRT.theme.css
 ```
 
 Once that is done, you can either include the link in your Vencord -> Themes
@@ -29,7 +30,7 @@ on Windows.
 ## Configuring
 
 You can configure a few settings in the QuickCSS feature of Vencord.
-Within the editor, you can edit these values:
+Within the editor, you can edit these values within the `:root` element:
 
 * `--crt-theme-phosphor-banner-speed`
 * `--crt-theme-phosphor-banner-height`
